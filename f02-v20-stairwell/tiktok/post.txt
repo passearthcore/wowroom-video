@@ -1,0 +1,31 @@
+TikTok post for video 20 (wide ledge over a stairwell), format 2.1. Ian posts this by hand.
+
+Post time: Mon 21 Dec 2026, 01:00 Taipei, the same time as the other apps.
+Pictures: slide01.jpg to slide09.jpg in this folder, in this order (slide 1 has the words, slide 8 is the app ad).
+Song: song_y7.mp3 (our song, the same cut as the videos, about 17 seconds).
+
+TITLE (photo posts have a title):
+what should I do with this space?? 😭
+
+CAPTION:
+which number would you pick? 👇 my app: getwowroom.com 💕 #fyp #interiordesign #homedecor #roomdecor
+
+FIRST COMMENT (post it right after, then pin it):
+my app: getwowroom.com ❤
+
+SETTINGS
+- Disclose post content: ON, then "Your brand" (we promote our own app).
+- AI-generated content: OFF (your rule, 22 Nov 2026).
+- Everyone can view. Comments, Duet and Stitch on.
+
+STEPS
+1. Upload: on the computer open TikTok Studio (tiktok.com), Upload, and pick the 9 slides in order.
+   If the website does not take photos, copy the 9 slides to your phone and use + then Upload, Photo.
+2. Song: TikTok photo posts take songs only from TikTok's own sound list (checked 22 Nov 2026),
+   so the MP3 file may not attach. Try this on the phone: open one of our TikTok videos with this song (videos 3 to 5), tap its sound,
+   tap "Use this sound", then pick the 9 slides. This is my guess, not tested.
+   If TikTok does not allow it, pick an upbeat TikTok song (about 120 beats a minute).
+3. Paste the title and the caption, set the settings above, and post.
+4. Post the first comment and pin it. Send Claude the post's link.
+
+BACKUP: if the slideshow does not work, post ../out/wowroom_v20_9x16.mp4 as a video. The song is inside it.
