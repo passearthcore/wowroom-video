@@ -1,0 +1,30 @@
+POST map-06: Countries with these traditional homes, Part 2
+Slides: 12 JPGs in this folder (01.jpg to 12.jpg), in this order, as one photo post.
+
+CAPTION (copy everything between the lines):
+-----
+#architecture #houses #travel #geography #fyp
+
+Country lists come from encyclopedia pages and may not be complete.
+
+Photos: Wikimedia Commons, CC BY 2.0 creativecommons.org/licenses/by/2.0, cropped and text added: Christian Córdova (slide 1L), Jorge Franganillo (slide 10L). Wikimedia Commons, CC BY 3.0 creativecommons.org/licenses/by/3.0, cropped and text added: Elvis Boaventura (slide 1R), Alireza Javaheri (slide 5R), ja:利用者:Mariemon (slide 8L). Wikimedia Commons, CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0, cropped and text added: Thomas Wozniak (slide 2L), Cristo Vlahos (slide 7L), Cahyo Ramadhani (slide 10R). Wikimedia Commons, CC BY-SA 2.0 creativecommons.org/licenses/by-sa/2.0, cropped and text added: Ray Bird (slide 3L), Hugh Llewelyn from Keynsham, UK (slide 9R), Fulvio Spada from Torino, Italy (slide 11R). Wikimedia Commons, CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0, cropped and text added: Andreas F. Borchert (slide 3R), Wolfmann (slide 4L), NevinThompson (slide 8R), Underbar dk (slide 9L), Ideophagous (slide 11L), John Fyfe (slide 12L), NewMexicophotographer1 (slide 12R). Wikimedia Commons, CC BY-SA 2.5 creativecommons.org/licenses/by-sa/2.5, cropped and text added: Fabienkhan (slide 5L). Wikimedia Commons, CC BY 4.0 creativecommons.org/licenses/by/4.0, cropped and text added: Jakub Hałun (slide 6L).
+Slides with a CC BY-SA photo are shared under the same license.
+-----
+
+SONG: Pick a popular calm sound in TikTok's sound list, like the copied page (globefolio used "Paris" by Else). A personal account shows all sounds.
+
+SOURCES (for us, not for the caption):
+01 Countries with stilt houses: https://en.wikipedia.org/wiki/Stilt_house (Kelong structures appear "in the following countries: Philippines, Malaysia, Indonesia and Singapore.") | https://en.wikipedia.org/wiki/Stilt_house ("commonly found in the southern coastal area of PNG") | https://en.wikipedia.org/wiki/Stilt_house ("still commonplace in parts of the Mosquito Coast in northeastern Nicaragua, and in northern Brazil") | https://en.wikipedia.org/wiki/Stilt_house (Chilean cities such as Castro) | https://en.wikipedia.org/wiki/Stilt_house ("common in the Maldives and Assam")
+03 Countries with half-timbered houses: https://en.wikipedia.org/wiki/Timber_framing ("The country most known for this kind of architecture is Germany") | https://en.wikipedia.org/wiki/Timber_framing ("characteristic of medieval and early modern Denmark, England, Germany") | https://en.wikipedia.org/wiki/Timber_framing ("northern and northeastern France and Switzerland")
+04 Countries with thatched cottages: https://en.wikipedia.org/wiki/Thatching ("In most of England, thatch remained the only roofing material") | https://en.wikipedia.org/wiki/Thatching ("Thatched roof house in Kilmore Quay, Ireland") | https://en.wikipedia.org/wiki/Thatching ("Thatch works on a house in Mecklenburg, Germany") | https://en.wikipedia.org/wiki/Thatching ("Thatched cottages in the sand dunes, Denmark") | https://en.wikipedia.org/wiki/Thatching ("Farm-house in the Netherlands near Alkmaar") | https://en.wikipedia.org/wiki/Thatching ("Cahire Breton cottages at Plougoumelen, Brittany, France")
+05 Countries with log houses: https://en.wikipedia.org/wiki/Log_house ("large regions of Sweden, Finland, Norway, the Baltic states, and Russia") | https://en.wikipedia.org/wiki/Log_house ("A traditional log house in Rimetea, Transylvania, Romania") | https://en.wikipedia.org/wiki/Log_house ("A log building, known as Blockbau, in Bavaria, Germany")
+06 Countries with windcatcher houses: https://en.wikipedia.org/wiki/Windcatcher ("In Egypt windcatchers are known as malqaf") | https://en.wikipedia.org/wiki/Windcatcher ("In Iran, a windcatcher is called a bâdgir") | https://en.wikipedia.org/wiki/Windcatcher ("Egypt, Iran, and the United Arab Emirates all claim it.") | https://en.wikipedia.org/wiki/Windcatcher ("An eight-sectioned masonry windtower in Souq Waqif, Doha, Qatar") | https://en.wikipedia.org/wiki/Windcatcher ("Simple windcatchers in Hyderabad, Pakistan, in the 1800s")
+07 Countries with turf houses: https://en.wikipedia.org/wiki/Icelandic_turf_houses ("Turf houses have been constructed since Iceland was settled in the 9th century.") | https://en.wikipedia.org/wiki/Turf_house ("Turf house in Sænautasel, Iceland.")
+08 Countries with chalets: https://en.wikipedia.org/wiki/Chalet ("typical of the Alpine region in Europe"; "A typical chalet in the Swiss Alps") | https://en.wikipedia.org/wiki/Chalet ("comes from the Arpitan-speaking part of Switzerland and the French Savoy region")
+09 Countries with machiya houses: https://en.wikipedia.org/wiki/Machiya ("traditional wooden townhouses found throughout Japan and typified in the historical capital of Kyoto.")
+10 Countries with siheyuan houses: https://en.wikipedia.org/wiki/Siheyuan ("is a traditional Chinese architectural style characterized by a courtyard enclosed by buildings on all four sides."; "prevalent throughout northern China, notably in Beijing and rural Shanxi.")
+11 Countries with tongkonan houses: https://en.wikipedia.org/wiki/Tongkonan ("Tongkonan is the traditional ancestral house, or rumah adat, of the Torajan people in South Sulawesi, Indonesia.")
+12 Countries with riads: https://en.wikipedia.org/wiki/Riad_(architecture) ("The riad is one of two main types of traditional Moroccan houses")
+13 Countries with adobe pueblos: https://en.wikipedia.org/wiki/Pueblo ("The people of some pueblos, such as Taos Pueblo, still inhabit centuries-old adobe pueblo buildings."; "currently in New Mexico, Arizona, and Texas")
+
+Photo proof: proof.csv in the post folder.

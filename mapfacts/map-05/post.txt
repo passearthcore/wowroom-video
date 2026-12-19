@@ -1,0 +1,29 @@
+POST map-05: Countries that built a new capital city
+Slides: 11 JPGs in this folder (01.jpg to 11.jpg), in this order, as one photo post.
+
+CAPTION (copy everything between the lines):
+-----
+#newcapital #geography #travel #fyp #cities
+
+Country lists come from encyclopedia pages and may not be complete.
+
+Photos: Wikimedia Commons, CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0, cropped and text added: Sintegrity (slide 1L), Dietmar Rabich (slide 2L), Ali Mujtaba (slide 4L), Shoaib Zafar (slide 4R), Raymondjoe1986 (slide 5L), Jula2812 (slide 5R), Nickknack00 (slide 6L), Laminesall96 (slide 8R), Nikhilb239 (slide 9L), Jonathan Mercieca (slide 10L). Wikimedia Commons, CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0, cropped and text added: Martin Falbisoner (slide 3L), Haakon S. Krohn (slide 6R), Subeesh Balan സുഭീഷ് ബാലൻ (slide 9R). Wikimedia Commons, CC BY 4.0 creativecommons.org/licenses/by/4.0, cropped and text added: Maatla Claudia (slide 7L). Wikimedia Commons, public domain: Initsogan (slide 8L).
+Slides with a CC BY-SA photo are shared under the same license.
+-----
+
+SONG: Pick a popular calm sound in TikTok's sound list, like the copied page (globefolio used "Paris" by Else). A personal account shows all sounds.
+
+SOURCES (for us, not for the caption):
+01 Brazil built Brasília (1960): https://en.wikipedia.org/wiki/Bras%C3%ADlia (Brasília was officially inaugurated in 21 April 1960; it was founded by President Juscelino Kubitschek on 21 April 1960, to replace Rio de Janeiro as the national capital.)
+02 Australia built Canberra (1913): https://en.wikipedia.org/wiki/Canberra (Canberra was established following the federation of the Australian colonies ... to serve as the seat of government for the new nation; an entirely planned city; The capital city was founded and formally named as Canberra in 1913.)
+03 USA built Washington, D.C. (1790): https://en.wikipedia.org/wiki/Washington,_D.C. (On July 9, 1790, Congress passed the Residence Act, which approved creating a national capital on the Potomac River.)
+04 Pakistan built Islamabad (1967): https://en.wikipedia.org/wiki/Islamabad (Built as a planned city along the Margalla Hills in the 1960s and established in 1967; replaced Karachi as Pakistan's national capital.)
+05 Nigeria built Abuja (1991): https://en.wikipedia.org/wiki/Abuja (Abuja is a planned city built mainly in the 1980s based on a master plan; It replaced Lagos (the most populous city in Nigeria) as the capital on 12 December 1991.)
+07 Belize built Belmopan (1970): https://en.wikipedia.org/wiki/Belmopan (built after that city's near destruction by Hurricane Hattie in 1961; the first phase of the new city was completed in 1970; The government was moved to Belmopan in 1970.)
+08 Botswana built Gaborone (1964): https://en.wikipedia.org/wiki/Gaborone (the city was planned to be the capital in the mid-1960s when the Bechuanaland Protectorate became an independent nation; founded in 1964.)
+09 Mauritania built Nouakchott (1959): https://en.wikipedia.org/wiki/Nouakchott (selected as the capital for the nascent nation of Mauritania, with construction beginning in 1958; in 1959 Nouakchott started with its founding.)
+10 India built New Delhi (1931): https://en.wikipedia.org/wiki/New_Delhi (Construction really began after World War I and was completed by 1931; The new capital was inaugurated on 13 February 1931, by Viceroy and Governor-General Irwin.)
+11 Malta built Valletta (1566): https://en.wikipedia.org/wiki/Valletta (immediately set out to build a new fortified city on the Sciberras Peninsula; The foundation stone of the city was laid by Grand Master de Valette on 28 March 1566; it became the capital on 18 March 1571.)
+14 Kazakhstan moved its capital to Astana (1997): https://en.wikipedia.org/wiki/Astana (On 10 December 1997, the capital of Kazakhstan was relocated from Almaty to Akmola; the decision to turn Astana into a modern and planned city was guided by Kisho Kurokawa.)
+
+Photo proof: proof.csv in the post folder.
